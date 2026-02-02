@@ -1,0 +1,120 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+  background: linear-gradient(135deg, #b8bcc6 0%, #e6e5e3 50%, #ffffff 100%);
+  min-height: 100vh;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+.hobby-img {
+  height: 320px;
+  width: 100%;
+  object-fit: contain;
+  background-color: #f8f9fa;
+  border: 2px solid #bb85af;
+}
+
+/* Calculator page styling */
+.container {
+  background-color: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  color: #1f192a;
+  font-weight: 600;
+}
+
+.form-label {
+  color: #1f192a;
+  font-weight: 500;
+}
+
+/* Hourly rate box */
+.bg-light {
+  background: linear-gradient(135deg, #e6e5e3 0%, #ffffff 100%) !important;
+  border: 2px solid #bb85af !important;
+}
+
+.text-primary {
+  color: #841fb6 !important;
+}
+
+/* Button styling */
+.btn-primary {
+  background: linear-gradient(135deg, #841fb6 0%, #bb85af 100%);
+  border: none;
+  font-weight: 500;
+  padding: 12px;
+  transition: transform 0.2s;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #bb85af 0%, #841fb6 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(187, 133, 175, 0.3);
+}
+
+.btn-outline-secondary {
+  border: 2px solid #b8bcc6;
+  color: #1f192a;
+  font-weight: 500;
+}
+
+.btn-outline-secondary:hover {
+  background-color: #b8bcc6;
+  color: white;
+  border-color: #b8bcc6;
+}
+
+/* Input styling */
+.form-control {
+  border: 2px solid #e6e5e3;
+  transition: border-color 0.3s;
+}
+
+.form-control:focus {
+  border-color: #bb85af;
+  box-shadow: 0 0 0 0.2rem rgba(187, 133, 175, 0.25);
+}
+
+/* Total cost display (if you use the div version) */
+.bg-success {
+  background: linear-gradient(135deg, #e6e5e3 0%, #bb85af 20%, #ffffff 100%) !important;
+}
+
+.border-success {
+  border-color: #841fb6 !important;
+}
+
+.text-success {
+  color: #841fb6 !important;
+}

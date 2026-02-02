@@ -1,0 +1,45 @@
+﻿@{
+    ViewData["Title"] = "My Skiing Hobby";
+}
+
+<div class="container mt-4 text-center">
+    <h1 class="display-4 mb-4">
+        <img src="~/snowflake.png" alt="Snowflake icon" width="40" class="me-2" />
+        Skiing: My Favorite Winter Hobby
+    </h1>
+
+    <div class="row mb-4">
+        <div class="col-md-6 mb-3 mb-md-0">
+            <img src="~/images/skiing1.jpg" class="img-fluid rounded shadow-sm hobby-img" alt="Skiing photo 1" />
+        </div>
+        <div class="col-md-6">
+            <img src="~/images/skiing2.jpg" class="img-fluid rounded shadow-sm hobby-img" alt="Skiing photo 2" />
+
+        </div>
+    </div>
+
+    <p>
+        Skiing is my favorite winter hobby because it combines speed, skill, and being
+        outdoors in the mountains. There’s nothing like carving down a slope after
+        fresh snowfall and enjoying the views from the chairlift.
+    </p>
+
+    <p>
+        I enjoy working on improving my technique, from making smooth turns to controlling
+        speed on steeper runs. Skiing is challenging, but that’s what makes it so rewarding.
+        Every day on the mountain feels like an opportunity to get better.
+    </p>
+
+    <p>
+        I also enjoy helping others learn how to ski or improve their confidence on the
+        slopes. Whether you’re brand new or looking to refine your skills, I offer ski
+        coaching sessions tailored to your needs.
+    </p>
+
+    <a asp-controller="Home"
+       asp-action="Calculator"
+       class="btn btn-primary mt-4 mb-5">
+        Calculate Ski Coaching Cost
+    </a>
+
+</div>
